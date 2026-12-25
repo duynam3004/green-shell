@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+build/
+.DS_Store
+Thumbs.db
+*.log
+
+# Local/Cloudflare secrets and tooling (never commit)
+.dev.vars
+.wrangler/
+config.local.js
+public/js/config.local.js
